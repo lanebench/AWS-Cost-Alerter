@@ -1,0 +1,4 @@
+alert_email    = "your@email.com"
+cost_threshold = 5
+project_name   = "cost-alerter"
+aws_region     = "us-east-1"
